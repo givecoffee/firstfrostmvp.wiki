@@ -1,7 +1,5 @@
 # FirstFrost MVP
 
-GitHub Pages website: 
-
 Week-by-week tracking of issues, pull requests, branches, and notes for the MVP of garden-tracking app FirstFrost hosted at [givecoffee/firstfrostmvp](https://github.com/givecoffee/firstfrostmvp). 
 
 For expanded week-by-week journey updates, see the included Devlog page for each section. 
@@ -118,7 +116,7 @@ Time Spent: 2 hours
 
 **Focus:** Row-level security - the most important work in the project. Every user owns their own rows, and the database enforces it, not the client.
 
-**Week 4 Devlog:** 
+**Week 4 Devlog:** https://github.com/givecoffee/firstfrostmvp/wiki/Week-04-%E2%80%90-Devlog
 
 
 **GitHub Issues**
