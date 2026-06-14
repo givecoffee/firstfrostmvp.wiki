@@ -21,9 +21,9 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 
 ---
 
-## Week 1 - Supabase provisioning and environment setup
+## Week 1 - Breaking Ground 
 
-**Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements.
+**Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements. What FirstFrost is and why it's being built. Setting up the repo, the project brief, and the DEVLOG before a single line of SQL gets written.
 
 **Week 1 Devlog:** 
 https://github.com/givecoffee/firstfrostmvp/wiki/Week-1-%E2%80%90-Devlog 
@@ -52,9 +52,9 @@ Time Spent:
 
 ---
 
-## Week 2 - Building the Schema
+## Week 2 - First Seeds
 
-**Focus:** 
+**Focus:** Defining the shape of the data - ENUMs, tables, constraints, and the decisions behind them. The schema is the foundation everything else depends on.
 
 **Week 2 Devlog:** 
 
@@ -75,9 +75,9 @@ Time Spent:
 
 ---
 
-## Week 3 
+## Week 3 - Taking Root
 
-**Focus:** 
+**Focus:** Foreign keys, triggers, and the logic that lives in the database instead of the app. This is where the system starts enforcing rules on its own.
 
 **Week 3 Devlog:** 
 
@@ -98,9 +98,9 @@ Time Spent:
 --- 
 
 
-## Week 4
+## Week 4 - Building the Fence
 
-**Focus:** 
+**Focus:** Row-level security - the most important work in the project. Every user owns their own rows, and the database enforces it, not the client.
 
 **Week 4 Devlog:** 
 
@@ -121,9 +121,9 @@ Time Spent:
 --- 
 
 
-## Week 5 
+## Week 5 - Thinning the Rows
 
-**Focus:** 
+**Focus:** Indexes and query planning. Making sure the database finds data efficiently instead of scanning everything every time.
 
 **Week 5 Devlog:** 
 
@@ -143,9 +143,9 @@ Time Spent:
 
 --- 
 
-## Week 6 
+## Week 6 - Reading the Weather
 
-**Focus:** 
+**Focus:** JSONB and flexible metadata - how to store information that doesn't fit neatly into fixed columns, and why that matters for future integrations.
 
 **Week 6 Devlog:** 
 
@@ -165,9 +165,9 @@ Time Spent:
 
 --- 
 
-## Week 7 
+## Week 7 - Cross-Pollination
 
-**Focus:** 
+**Focus:** JOINs and filtering - writing queries that pull related data across tables and return exactly what's needed, nothing more.
 
 **Week 7 Devlog:** 
 
@@ -187,9 +187,9 @@ Time Spent:
 
 --- 
 
-## Week 8 
+## Week 8 - First Harvest
 
-**Focus:** 
+**Focus:** Building the Postman suite and testing every endpoint. This is where the schema gets proven, not assumed.
 
 **Week 8 Devlog:** 
 
@@ -209,9 +209,9 @@ Time Spent:
 
 --- 
 
-## Week 9 
+## Week 9 - Checking the Fences
 
-**Focus:** 
+**Focus:** Adversarial RLS verification and aggregation queries. Trying to break the security controls with a second account, then confirming they held.
 
 **Week 9 Devlog:** 
 
@@ -231,9 +231,9 @@ Time Spent:
 
 --- 
 
-## Week 10 
+## Week 10 - Reflection
 
-**Focus:** 
+**Focus:** Looking back at the full "season" or developmental cycle - what worked, what surprised, and what this project is worth explaining to someone hiring.
 
 **Week 10 Devlog:** 
 
