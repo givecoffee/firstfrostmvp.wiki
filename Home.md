@@ -34,7 +34,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 - Provisioned the Supabase Postgres instance and confirmed connection from local tooling.
 - Locked in version check workflow so later weeks don't drift on Postgres or psql versions.
 
-**Time Spent** 
+Time Spent:
 1 Hour
 
 ---
