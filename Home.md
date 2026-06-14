@@ -107,6 +107,8 @@ Time Spent: 3 hours
 
 **Notes**
 
+- All six verified in information_schema.triggers, four updated_at triggers, one on_auth_user_created, and one set_task_completed_at
+
 Time Spent: 2 hours
 
 --- 
