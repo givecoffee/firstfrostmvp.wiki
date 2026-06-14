@@ -27,4 +27,4 @@ As part of the Schema Foundation milestone, this week was very important in gett
 ### Verification: 
 ![Server Launched Dashboard of Supabase](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/server-launched.png?raw=true)
 
-
+![Version Check Query Result](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/version-check.png?raw=true)
