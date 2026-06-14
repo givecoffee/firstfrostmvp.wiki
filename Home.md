@@ -48,7 +48,7 @@ https://github.com/givecoffee/firstfrostmvp/wiki/Week-1-%E2%80%90-Devlog
 - Locked in version check workflow so later weeks don't drift on Postgres or psql versions.
 
 Time Spent:
-1 Hour
+2 Hours
 
 ---
 
