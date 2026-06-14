@@ -52,6 +52,208 @@ Time Spent:
 
 ---
 
+## Week 2 - Building the Schema
+
+**Focus:** 
+
+**Week 2 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+
+---
+
+## Week 3 
+
+**Focus:** 
+
+**Week 3 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+--- 
+
+
+## Week 4
+
+**Focus:** 
+
+**Week 4 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+--- 
+
+
+## Week 5 
+
+**Focus:** 
+
+**Week 5 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+--- 
+
+## Week 6 
+
+**Focus:** 
+
+**Week 6 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+--- 
+
+## Week 7 
+
+**Focus:** 
+
+**Week 7 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+--- 
+
+## Week 8 
+
+**Focus:** 
+
+**Week 8 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+--- 
+
+## Week 9 
+
+**Focus:** 
+
+**Week 9 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+--- 
+
+## Week 10 
+
+**Focus:** 
+
+**Week 10 Devlog:** 
+
+
+**GitHub Issues**
+
+
+**Pull Requests**
+
+
+**Branches**
+
+
+**Notes**
+
+Time Spent:
+
+--- 
+
+
 ## Conventions
 
 **Issue titles** follow the format used in Week 1: a verb-led description that maps cleanly onto a branch name. Example: _Provision Supabase PostgreSQL instance_ → branch `1-provision-supabase-postgresql-instance`.
