@@ -209,21 +209,26 @@ Time Spent: 1 hour
 
 **Focus:** JOINs and filtering - writing queries that pull related data across tables and return exactly what's needed, nothing more.
 
-**Week 7 Devlog:** 
-
+**Week 7 Devlog:** https://github.com/givecoffee/firstfrostmvp/wiki/Week-07-%E2%80%90-Devlog
 
 **GitHub Issues**
 
+- https://github.com/givecoffee/firstfrostmvp/issues/13
 
 **Pull Requests**
 
+- https://github.com/givecoffee/firstfrostmvp/pull/30
 
 **Branches**
 
+- https://github.com/givecoffee/firstfrostmvp/tree/analytics%2F13-filtering-joins
 
 **Notes**
 
-Time Spent:
+- All three JOIN types confirmed working - INNER JOIN returned only plants with logs, FULL OUTER JOIN surfaced the orphaned "Check pH levels" task with `plant_id` NULL. 
+- The SET NULL behavior from Issue #6 paid off here as a legitimate data integrity story rather than a manufactured demo.
+
+Time Spent: 2 hours
 
 --- 
 
