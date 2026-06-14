@@ -123,16 +123,26 @@ Time Spent: 2 hours
 
 **GitHub Issues**
 
+- https://github.com/givecoffee/firstfrostmvp/issues/8
+- https://github.com/givecoffee/firstfrostmvp/issues/9
+
 
 **Pull Requests**
 
+- https://github.com/givecoffee/firstfrostmvp/pull/25
 
 **Branches**
 
 
+- https://github.com/givecoffee/firstfrostmvp/tree/schema%2F8-rls-policies 
+- https://github.com/givecoffee/firstfrostmvp/tree/9-schema-verification 
+
 **Notes**
 
-Time Spent:
+- RLS enabled on all five tables with 15 policies. 
+- rowsecurity = true confirms the policies are enforced on every request.
+
+Time Spent: 2 hours
 
 --- 
 
