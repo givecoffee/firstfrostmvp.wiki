@@ -4,13 +4,17 @@ GitHub Pages website:
 
 Week-by-week tracking of issues, pull requests, branches, and notes for the MVP of garden-tracking app FirstFrost hosted at [givecoffee/firstfrostmvp](https://github.com/givecoffee/firstfrostmvp). 
 
+For expanded week-by-week journey updates, see the included Devlog page for each section. 
+
 ## Topics
 
 - **Focus** - the main thing the week was about, in one line
+- **Devlog link** - goes to an expanded, more comprehensive breakdown of that week's phase in development
 - **GitHub Issues** - every issue opened or worked on that week
 - **Pull Requests** - every PR opened, merged, or reviewed
 - **Branches** - branches created for the week's work
 - **Notes** - anything worth remembering (decisions made, things that broke, what carried over to the next week)
+- **Devlog link** - goes to an expanded, more comprehensive breakdown of that week's phase in development
 - **Demos** - Walkthroughs of changes and demonstrations of features
 
 Links go to GitHub directly. If a link 404s, the branch was probably deleted after merge.
@@ -20,6 +24,8 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 ## Week 1 - Supabase provisioning and environment setup
 
 **Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements.
+
+** Week 1 Devlog** 
 
 **GitHub Issues**
 - https://github.com/givecoffee/firstfrostmvp/issues/1
