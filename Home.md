@@ -77,8 +77,10 @@ Time Spent:
 
 **Notes**
 
-Time Spent: 3 hours
+- TRUNCATE cleared the data, DROP removed the table entirely.
+- The error code 42P01 is PostgreSQL saying there is a missing relation. 
 
+Time Spent: 3 hours
 
 ---
 
