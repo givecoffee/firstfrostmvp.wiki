@@ -264,21 +264,31 @@ Time Spent: 2 hours
 
 **Focus:** Adversarial RLS verification and aggregation queries. Trying to break the security controls with a second account, then confirming they held.
 
-**Week 9 Devlog:** 
+**Week 9 Devlog:** https://github.com/givecoffee/firstfrostmvp/wiki/Week-09-%E2%80%90-Devlog
 
 
 **GitHub Issues**
 
+- https://github.com/givecoffee/firstfrostmvp/issues/16
+
 
 **Pull Requests**
+
+- https://github.com/givecoffee/firstfrostmvp/pull/32
 
 
 **Branches**
 
+- https://github.com/givecoffee/firstfrostmvp/tree/api%2F15-postman-crud
+
 
 **Notes**
 
-Time Spent:
+- All 14 CRUD requests verified across five tables - triggers firing on every PATCH
+- `completed_at` set automatically on task completion
+- the data_logs append-only policy confirmed returning 200 with an empty array on PATCH
+
+Time Spent: 6 hours
 
 --- 
 
