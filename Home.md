@@ -1,1 +1,52 @@
-FirstFrost (MVP) Wiki
+# FirstFrost MVP
+
+GitHub Pages website: 
+
+Week-by-week tracking of issues, pull requests, branches, and notes for the MVP of garden-tracking app FirstFrost hosted at [givecoffee/firstfrostmvp](https://github.com/givecoffee/firstfrostmvp). 
+
+## Topics
+
+- **Focus** - the main thing the week was about, in one line
+- **GitHub Issues** - every issue opened or worked on that week
+- **Pull Requests** - every PR opened, merged, or reviewed
+- **Branches** - branches created for the week's work
+- **Notes** - anything worth remembering (decisions made, things that broke, what carried over to the next week)
+- **Demos** - Walkthroughs of changes and demonstrations of features
+
+Links go to GitHub directly. If a link 404s, the branch was probably deleted after merge.
+
+---
+
+## Week 1 - Supabase provisioning and environment setup
+
+**Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements.
+
+**GitHub Issues**
+- https://github.com/givecoffee/firstfrostmvp/issues/1
+
+**Pull Requests**
+- https://github.com/givecoffee/firstfrostmvp/pull/17
+
+**Branches**
+- https://github.com/givecoffee/firstfrostmvp/tree/1-provision-status-check
+
+**Notes**
+- Provisioned the Supabase Postgres instance and confirmed connection from local tooling.
+- Locked in version check workflow so later weeks don't drift on Postgres or psql versions.
+
+**Time Spent** 
+1 Hour
+
+---
+
+## Conventions
+
+**Issue titles** follow the format used in Week 1: a verb-led description that maps cleanly onto a branch name. Example: _Provision Supabase PostgreSQL instance_ → branch `1-provision-supabase-postgresql-instance`.
+
+**Branch naming** uses one of two patterns depending on the work:
+- `<issue-number>-<short-description>` for issue-driven work (e.g., `1-provision-supabase-postgresql-instance`)
+- `<type>/<week>-<short-description>` for setup or recurring work (e.g., `setup/week1-version-check`, `feature/jsonb-movie-details`)
+
+**Pull requests** reference the issue they close with `Closes #N` in the description so the issue auto-closes on merge.
+
+**Wiki updates** happen at the end of each week as part of the dev update. If a week's section is still showing placeholder text, that week hasn't been wrapped up yet.
