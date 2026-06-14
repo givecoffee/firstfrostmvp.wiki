@@ -150,21 +150,30 @@ Time Spent: 2 hours
 
 **Focus:** Indexes and query planning. Making sure the database finds data efficiently instead of scanning everything every time.
 
-**Week 5 Devlog:** 
+**Week 5 Devlog:** https://github.com/givecoffee/firstfrostmvp/wiki/Week-05-%E2%80%90-Devlog
 
 
 **GitHub Issues**
 
+- https://github.com/givecoffee/firstfrostmvp/issues/10
+- https://github.com/givecoffee/firstfrostmvp/issues/11
 
 **Pull Requests**
 
+- https://github.com/givecoffee/firstfrostmvp/pull/27
+- https://github.com/givecoffee/firstfrostmvp/pull/28
 
 **Branches**
 
+- https://github.com/givecoffee/firstfrostmvp/tree/10-seed-performance-data
+- https://github.com/givecoffee/firstfrostmvp/tree/perf%2F11-indexing
 
 **Notes**
 
-Time Spent:
+- `metric_type` only has four distinct values — lower cardinality means the index is less selective.
+-  not as dramatic as a 1m row change, but 74.6% faster 
+
+Time Spent: 2 hours
 
 --- 
 
