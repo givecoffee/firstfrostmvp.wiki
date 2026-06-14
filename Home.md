@@ -33,9 +33,11 @@ https://github.com/givecoffee/firstfrostmvp/wiki/Week-1-%E2%80%90-Devlog
 
 **Pull Requests**
 - https://github.com/givecoffee/firstfrostmvp/pull/17
+- https://github.com/givecoffee/firstfrostmvp/pull/18
 
 **Branches**
 - https://github.com/givecoffee/firstfrostmvp/tree/1-provision-status-check
+- https://github.com/givecoffee/firstfrostmvp/tree/schema%2F2-enums
 
 **Notes**
 - Provisioned the Supabase Postgres instance and confirmed connection from local tooling.
