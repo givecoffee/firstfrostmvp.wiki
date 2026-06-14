@@ -147,17 +147,18 @@ Verified PostgreSQL version:
 
 Create four enum types:
 
-![[enum-types.png]]
+![Creating four enum types](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/enum-types.png?raw=true)
 
 Check if they exist:
 
-![[enum-types-return.png]]
+![Enum Types Return](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/enum-types-return.png?raw=true)
 
 Create tables without RLS on (so we can set up our own policies):
 
-![[create-tables-unrestricted.png]]
+![Creating tables without RLS](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/create-tables-unrestricted.png?raw=true)
 
 Verify the tables: 
 
 ![[create-tables-verified.png]]
+![Verify tables created](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/create-tables-verified.png?raw=true)
 
