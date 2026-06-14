@@ -181,21 +181,27 @@ Time Spent: 2 hours
 
 **Focus:** JSONB and flexible metadata - how to store information that doesn't fit neatly into fixed columns, and why that matters for future integrations.
 
-**Week 6 Devlog:** 
+**Week 6 Devlog:** https://github.com/givecoffee/firstfrostmvp/wiki/Week-06-%E2%80%90-Devlog
 
 
 **GitHub Issues**
 
+- https://github.com/givecoffee/firstfrostmvp/issues/12
 
 **Pull Requests**
 
+- https://github.com/givecoffee/firstfrostmvp/pull/29
 
 **Branches**
 
+- https://github.com/givecoffee/firstfrostmvp/tree/schema%2F12-jsonb-metadata
 
 **Notes**
 
-Time Spent:
+- JSONB let two plants store completely different metadata in one column. nutrient and reservoir specs for the hydro plant, soil amendments and sun exposure for the outdoor plant.
+- GIN index deployed on `metadata`; both `->>` extraction and `@>` containment queries returned correct results.
+
+Time Spent: 1 hour
 
 --- 
 
