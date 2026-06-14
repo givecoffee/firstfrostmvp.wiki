@@ -56,21 +56,29 @@ Time Spent:
 
 **Focus:** Defining the shape of the data - ENUMs, tables, constraints, and the decisions behind them. The schema is the foundation everything else depends on.
 
-**Week 2 Devlog:** 
+**Week 2 Devlog:** https://github.com/givecoffee/firstfrostmvp/wiki/Week-2 
 
 
 **GitHub Issues**
 
+- https://github.com/givecoffee/firstfrostmvp/issues/4
+- https://github.com/givecoffee/firstfrostmvp/issues/5
 
 **Pull Requests**
 
+- https://github.com/givecoffee/firstfrostmvp/pull/20
+-  https://github.com/givecoffee/firstfrostmvp/pull/21
+  
 
 **Branches**
+
+- https://github.com/givecoffee/firstfrostmvp/tree/schema%2F4-evolution-demo
+- https://github.com/givecoffee/firstfrostmvp/tree/5-seed-test-data
 
 
 **Notes**
 
-Time Spent:
+Time Spent: 3 hours
 
 
 ---
