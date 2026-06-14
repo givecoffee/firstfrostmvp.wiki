@@ -143,21 +143,27 @@ ORDER BY tablename, policyname;
 ### Verification/Screenshots: 
 
 rls policy verify
+
 <img width="486" height="824" alt="rls-policy-verify" src="https://github.com/user-attachments/assets/b8ebd205-358c-43c9-884e-bbd25c360b10" />
 
 
 row security true
+
 <img width="283" height="491" alt="rowsecurity-true" src="https://github.com/user-attachments/assets/de3e4ec2-63d9-4188-97e7-78f53982e5d9" />
 
 schema check tables
+
 <img width="273" height="543" alt="schema-check-tables" src="https://github.com/user-attachments/assets/a4acee01-b558-47f2-a056-384e125b7a13" />
 
 schema check foreign keys
+
 <img width="421" height="639" alt="schema-check-foreignkeys" src="https://github.com/user-attachments/assets/0fb407b2-0af4-4d68-ac81-1ab7fd0b103f" />
 
 schema check triggers
+
 <img width="425" height="567" alt="schema-check-triggers" src="https://github.com/user-attachments/assets/d7dd234d-2a29-40fd-9d25-debb96cc218c" />
 
 schema check policy
+
 <img width="482" height="818" alt="schema-check-policy" src="https://github.com/user-attachments/assets/515f5c72-25a3-4312-8264-2282f30fe12d" />
 
