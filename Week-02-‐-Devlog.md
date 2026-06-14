@@ -184,6 +184,6 @@ All five tables seeded and verified. Milestone 1 on the GitHub Issues tracking t
 
 ![Error 42P01](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/drop-table-error.png?raw=true)
 
-[Auth Users Seed](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/authusers-seed.png?raw=true)
+![Auth Users Seed](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/authusers-seed.png?raw=true)
 
-[Auth Users Seed Check](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/authusers-seed-check.png?raw=true)
+![Auth Users Seed Check](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/authusers-seed-check.png?raw=true)
