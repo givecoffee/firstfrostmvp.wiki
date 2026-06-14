@@ -159,6 +159,5 @@ Create tables without RLS on (so we can set up our own policies):
 
 Verify the tables: 
 
-![[create-tables-verified.png]]
 ![Verify tables created](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/create-tables-verified.png?raw=true)
 
