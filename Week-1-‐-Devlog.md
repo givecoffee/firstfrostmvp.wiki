@@ -140,9 +140,11 @@ These shows all 5 tables created: data_logs, plants, profiles, spaces, and tasks
 ### Verification/Screenshots: 
 
 Server Launched:
+
 ![Server Launched Dashboard of Supabase](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/server-launched.png?raw=true)
 
 Verified PostgreSQL version:
+
 ![Version Check Query Result](https://github.com/givecoffee/firstfrostmvp/blob/main/docs/ss/version-check.png?raw=true)
 
 Create four enum types:
