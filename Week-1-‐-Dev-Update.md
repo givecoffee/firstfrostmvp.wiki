@@ -1,3 +1,4 @@
+## Week 1 
 
 As part of the Schema Foundation milestone, this week was very important in getting the project off the ground. After theorizing, it's time to set up the database and start sorting through the essential basic steps: 
 
