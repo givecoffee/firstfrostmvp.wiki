@@ -93,12 +93,17 @@ Time Spent: 3 hours
 
 **GitHub Issues**
 
+- https://github.com/givecoffee/firstfrostmvp/issues/6
+- https://github.com/givecoffee/firstfrostmvp/issues/7
 
 **Pull Requests**
 
+- https://github.com/givecoffee/firstfrostmvp/pull/23
 
 **Branches**
 
+- https://github.com/givecoffee/firstfrostmvp/tree/6-referential-integrity-tests
+- https://github.com/givecoffee/firstfrostmvp/tree/schema%2F7-triggers 
 
 **Notes**
 
