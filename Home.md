@@ -130,6 +130,7 @@ Time Spent: 2 hours
 **Pull Requests**
 
 - https://github.com/givecoffee/firstfrostmvp/pull/25
+- https://github.com/givecoffee/firstfrostmvp/pull/26
 
 **Branches**
 
