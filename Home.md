@@ -65,7 +65,8 @@ Time Spent:
 **Pull Requests**
 
 - https://github.com/givecoffee/firstfrostmvp/pull/20
--  https://github.com/givecoffee/firstfrostmvp/pull/21
+- https://github.com/givecoffee/firstfrostmvp/pull/21
+- https://github.com/givecoffee/firstfrostmvp/pull/22 
   
 
 **Branches**
