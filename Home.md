@@ -275,11 +275,13 @@ Time Spent: 2 hours
 **Pull Requests**
 
 - https://github.com/givecoffee/firstfrostmvp/pull/32
+- https://github.com/givecoffee/firstfrostmvp/pull/37
 
 
 **Branches**
 
 - https://github.com/givecoffee/firstfrostmvp/tree/api%2F15-postman-crud
+- https://github.com/givecoffee/firstfrostmvp/tree/16-rls-cross-user-test
 
 
 **Notes**
