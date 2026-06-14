@@ -236,21 +236,27 @@ Time Spent: 2 hours
 
 **Focus:** Building the Postman suite and testing every endpoint. This is where the schema gets proven, not assumed.
 
-**Week 8 Devlog:** 
-
+**Week 8 Devlog:** https://github.com/givecoffee/firstfrostmvp/wiki/Week-08-%E2%80%90-Devlog
 
 **GitHub Issues**
 
+- https://github.com/givecoffee/firstfrostmvp/issues/14
+- https://github.com/givecoffee/firstfrostmvp/issues/15
 
 **Pull Requests**
 
+- https://github.com/givecoffee/firstfrostmvp/pull/31
 
 **Branches**
 
+- https://github.com/givecoffee/firstfrostmvp/tree/api%2F14-postman-setup
 
 **Notes**
 
-Time Spent:
+- Postman environment configured and auth request returning 200. 
+- Email rate limiting on Supabase free tier required inserting users directly via SQL and setting passwords with `crypt()` 
+
+Time Spent: 2 hours
 
 --- 
 
