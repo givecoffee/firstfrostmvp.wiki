@@ -26,7 +26,7 @@ Links go to GitHub directly. If a link 404s, the branch was probably deleted aft
 **Focus:** Stand up the Postgres instance on Supabase and confirm the local dev environment matches the assignment requirements. What FirstFrost is and why it's being built. Setting up the repo, the project brief, and the DEVLOG before a single line of SQL gets written.
 
 **Week 1 Devlog:** 
-https://github.com/givecoffee/firstfrostmvp/wiki/Week01%E2%80%90Devlog
+https://github.com/givecoffee/firstfrostmvp/wiki/Week-01-%E2%80%90-Devlog
 
 **GitHub Issues**
 - https://github.com/givecoffee/firstfrostmvp/issues/1
