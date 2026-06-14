@@ -88,7 +88,7 @@ Time Spent: 3 hours
 
 **Focus:** Foreign keys, triggers, and the logic that lives in the database instead of the app. This is where the system starts enforcing rules on its own.
 
-**Week 3 Devlog:** 
+**Week 3 Devlog:** https://github.com/givecoffee/firstfrostmvp/wiki/Week-03-%E2%80%90-Devlog
 
 
 **GitHub Issues**
@@ -107,7 +107,7 @@ Time Spent: 3 hours
 
 **Notes**
 
-Time Spent:
+Time Spent: 2 hours
 
 --- 
 
