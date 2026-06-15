@@ -19,7 +19,7 @@ Sole developer. Designed and built the full backend from scratch over ten weeks.
 ### Week 10 PRs:
 
 - https://github.com/givecoffee/firstfrostmvp/pull/41
-- https://github.com/givecoffee/firstfrostmvp/pull/42
+- https://github.com/givecoffee/firstfrostmvp/pull/43
 
 
 ### Time Spent: 4 hours
